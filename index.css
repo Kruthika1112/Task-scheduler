@@ -1,0 +1,33 @@
+.inp{
+    display: flex;
+    align-items: center;
+    border-radius: 50px;
+    overflow: hidden;
+    background-color: #f1d5a5;
+}
+
+.inp input{
+    flex: 1;
+    height: 55px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    padding: 0 20px;
+    background-color: transparent;
+    color: #333;
+}
+
+.inp button{
+    height: 55px;
+    padding: 0 25px;
+    border: none;
+    background-color: #ff9800;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 0 50px 50px 0;
+}
+
+.inp button:hover{
+    background-color: #e68900;
+}
